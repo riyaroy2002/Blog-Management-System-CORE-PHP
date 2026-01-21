@@ -116,22 +116,22 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                               readonly><?= htmlspecialchars($blog['content']) ?></textarea>
                 </div>
 
-                <!-- Current Image -->
+                <!--Image -->
                 <?php if (!empty($blog['image'])): ?>
                     <div class="mb-3">
-                        <label class="form-label">Current Image</label><br>
+                        <label class="form-label">Image</label><br>
                         <img src="/uploads/<?= htmlspecialchars($blog['image']) ?>"
                              style="max-width:180px;border-radius:6px;">
                     </div>
                 <?php endif; ?>
 
-                <div class="mb-3">
-                    <label class="form-label">Replace Image</label>
+                <!-- <div class="mb-3">
+                    <label class="form-label">Image</label>
                     <input type="file"
                            name="image"
                            class="form-control"
-                           accept="image/png,image/jpeg,image/jpg">
-                </div>
+                           accept="image/png,image/jpeg,image/jpg" disabled>
+                </div> -->
 
                 <!-- Status Dropdown -->
                 <div class="mb-3">
